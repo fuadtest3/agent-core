@@ -1,0 +1,31 @@
+# Core
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+websockets==12.0
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# LLM
+openai==1.6.1
+httpx==0.25.2
+
+# Memory
+chromadb==0.4.22
+
+# CLI
+rich==13.7.0
+prompt-toolkit==3.0.41
+pyperclip==1.8.2
+
+# Tools
+aiofiles==23.2.1
+beautifulsoup4==4.12.2
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Utils
+python-dotenv==1.0.0
+asyncio==3.4.3
+typing-extensions==4.8.0
